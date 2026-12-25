@@ -35,6 +35,7 @@
       margin: 0.22em 0.4em 0.18em 0;
       transition: background 0.3s, transform 0.2s;
       box-shadow: 0 2px 8px rgba(0,0,0,0.09);
+      text-decoration: none;
     }
     .button:hover {
       background: var(--accent);
@@ -100,6 +101,7 @@
       font-size: 1.28em;
       font-weight: 700;
       color: var(--accent);
+      text-decoration: none;
     }
     nav#nav .links a, nav#nav .icons a {
       color: var(--text-dark);
@@ -107,6 +109,7 @@
       font-weight: 500;
       font-size: 1em;
       transition: color 0.2s;
+      text-decoration: none;
     }
     nav#nav .links a:hover, nav#nav .icons a:hover {
       color: var(--accent);
@@ -174,7 +177,7 @@
       color: #444;
       padding: 0 1em 1em 1em;
       font-size: 1em;
-      flex-grow:1;
+      flex-grow: 1;
     }
     article .actions {
       text-align: center;
@@ -286,7 +289,24 @@
   <section id="main">
     <div class="projects-grid">
 
-      <!-- 1. Tableau Dashboards (moved to top) -->
+      <!-- 0. AI Photo Calorie Tracker (Newest Live App) -->
+      <article class="post">
+        <img src="https://unsplash.com" alt="AI Photo Calorie Tracker">
+        <h2>AI Photo Calorie &amp; Macro Tracker</h2>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Computer Vision (CLIP)</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">Streamlit</span>
+        </div>
+        <p>Zero-API food recognition app that detects meal ingredients from photos and calculates calories and macros using 7,800+ USDA foods.</p>
+        <div class="actions">
+          <a href="https://snap-the-food.streamlit.app/" target="_blank" class="button">Try App</a>
+          <a href="https://github.com/Adharsh-Reddy-Chirra/Calorie-Tracker" target="_blank" class="button">View Code</a>
+        </div>
+      </article>
+
+      <!-- 1. Tableau Dashboards -->
       <article class="post">
         <img src="images/tableau.png" alt="Tableau Projects">
         <h2>Tableau Dashboards</h2>
@@ -331,8 +351,7 @@
         </div>
       </article>
 
-      <!-- Rest in original relative order -->
-
+      <!-- 4. Payment Fraud Detection -->
       <article class="post">
         <img src="images/Fraud detection.png" alt="Payment Fraud Detection">
         <h2>Payment Fraud Detection</h2>
@@ -349,6 +368,7 @@
         </div>
       </article>
 
+      <!-- 5. Revenue-Pulse Dashboard -->
       <article class="post">
         <img src="images/revenue contributions.png" alt="Revenue-Pulse Dashboard">
         <h2>Revenue-Pulse: Strategic Intelligence</h2>
@@ -364,6 +384,7 @@
         </div>
       </article>
 
+      <!-- 6. Interactive Web Application -->
       <article class="post">
         <img src="images/web application.png" alt="Interactive Web Blog Application">
         <h2>Interactive Web Application</h2>
@@ -378,6 +399,7 @@
         </div>
       </article>
 
+      <!-- 7. Sentiment Analysis -->
       <article class="post">
         <img src="https://miro.medium.com/v2/resize:fit:670/1*Df-gJ2MOIZmoDKPVnva39A.png" alt="Sentiment Analysis">
         <h2>Sentiment Analysis</h2>
@@ -392,6 +414,7 @@
         </div>
       </article>
 
+      <!-- 8. Route Optimizer -->
       <article class="post">
         <img src="https://log-hub.com/wp-content/uploads/2024/03/daa_route_optimization-scaled.webp" alt="Route Optimizer">
         <h2>Route Optimizer</h2>
@@ -407,6 +430,7 @@
         </div>
       </article>
 
+      <!-- 9. Dashboard Reviews Report -->
       <article class="post">
         <img src="images/dashboard report.png" alt="Dashboard Review Report">
         <h2>Dashboard Reviews Report</h2>
@@ -452,4 +476,3 @@
   </script>
 </body>
 </html>
-
